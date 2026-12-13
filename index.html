@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My Study Zone</title>
+<meta name="description" content="An offline study space: courses and lectures, notes, PDF files, links, and an exam countdown.">
+<meta name="theme-color" content="#0e6b5c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1514" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="My Study Zone">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="./vendor/fonts/fonts.css">
+<link rel="stylesheet" href="./app.css">
+</head>
+<body>
+
+<div id="splash">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"><defs><linearGradient id="lgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16a58b"/><stop offset="1" stop-color="#094a41"/></linearGradient></defs><rect width="512" height="512" rx="112" fill="url(#lgG)"/><path d="M92 304C158 282 226 286 256 320C286 286 354 282 420 304V408C354 386 286 390 256 424C226 390 158 386 92 408Z" fill="#fff"/><path d="M256 320V424" stroke="#0e6b5c" stroke-width="6" stroke-linecap="round"/><g transform="rotate(-35 256 188)"><rect x="170" y="144" width="172" height="88" rx="44" fill="#fff"/><path d="M256 144H298A44 44 0 0 1 298 232H256Z" fill="#f0a35a"/></g></svg>
+  <h1 id="splashTitle"></h1>
+  <p>MY STUDY ZONE</p>
+</div>
+
+<header class="topbar">
+  <button class="icon-btn" data-a="openNav" id="navBtn" aria-haspopup="dialog">☰</button>
+  <span class="brand" id="brand"></span>
+  <span class="spacer"></span>
+  <span class="local-chip" id="localChip"><i class="dot"></i><span id="localChipText"></span></span>
+  <button class="icon-btn" data-a="settings" id="setBtn" aria-haspopup="dialog">⚙</button>
+</header>
+
+<button class="contextbar" data-a="openNav" id="ctxBar" aria-haspopup="dialog">
+  <span class="ctx" id="ctxText"></span>
+  <span aria-hidden="true">▾</span>
+</button>
+
+<div id="bannerHost"></div>
+
+<div class="layout">
+  <aside class="side" id="side">
+    <nav class="tabs" id="tabs"></nav>
+    <div id="treeHost"></div>
+  </aside>
+  <main id="main" tabindex="-1"></main>
+</div>
+
+<nav class="bottomnav" id="bottomnav"></nav>
+
+<div id="sheetHost"></div>
+<div id="snack" class="snack" hidden><span id="snackText"></span><button data-a="undo" id="snackBtn" hidden></button><button data-a="dismissSnack" id="snackClose">✕</button></div>
+
+<script src="./sync.js" defer></script>
+<script src="./app.js" defer></script>
+<script src="./annotate.js" defer></script>
+</body>
+</html>
